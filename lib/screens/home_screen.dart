@@ -24,6 +24,7 @@ class _HomeScreenState extends State<HomeScreen> {
         onTap: (index) {
           setState(() {
             _currentIndex = index;
+            // fdsaf dfads fadsf af
           });
         },
         type: BottomNavigationBarType.fixed,
